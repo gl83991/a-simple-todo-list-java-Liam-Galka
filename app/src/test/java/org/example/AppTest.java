@@ -1,5 +1,11 @@
 package org.example;
 
+import org.junit.jupiter.api.Test;
+
 class AppTest {
-  // Put your tests here!
+  @Test
+  public void appRunWithoutCrashing() {
+    String[] args = {};
+    App.main(args);
+  }
 }
